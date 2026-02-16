@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000";
+const API_URL = "http://34.229.121.74:5000";
 
 async function fetchMessages() {
   const res = await fetch(`${API_URL}/messages`);
